@@ -1,0 +1,6 @@
+{
+  "name": "SmartPark EPMS",
+  "description": "Employee Payroll Management System for SmartPark, featuring employee recording, department management, and automated payroll reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
